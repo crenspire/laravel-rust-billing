@@ -1,7 +1,7 @@
 # Billing
 
 <!-- crenspire:header -->
-![Laravel Rust 0.3](https://img.shields.io/badge/Laravel%20Rust-0.3-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Laravel Rust 0.4](https://img.shields.io/badge/Laravel%20Rust-0.4-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Go: [crenspire/laravel-go-billing](https://github.com/crenspire/laravel-go-billing).
 
@@ -11,7 +11,7 @@ Also available for Laravel Go: [crenspire/laravel-go-billing](https://github.com
 Subscriptions and one-off payments for [Laravel Rust](https://github.com/laravel/rust-framework), in the spirit of Laravel Cashier, with **Stripe** and **Razorpay** behind one provider-neutral API. It is the Rust counterpart of the Go package `github.com/crenspire/laravel-go-billing`: same tables, columns, and environment variables, so both stacks can share a database.
 
 > [!NOTE]
-> The crate targets Laravel Rust 0.3, which is in beta, and may need changes when the framework releases breaking changes.
+> The crate targets Laravel Rust 0.4, which is in beta, and may need changes when the framework releases breaking changes.
 
 > [!WARNING]
 > The crate calls Stripe's and Razorpay's REST APIs directly through the framework's HTTP client, without their SDKs, and several fields were written from memory. **Check every field in [Provider fields to verify](#provider-fields-to-verify) against the providers' API references, in test mode, before you take real payments.**

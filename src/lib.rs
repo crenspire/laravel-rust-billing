@@ -49,7 +49,7 @@
 //! | `RAZORPAY_TOTAL_COUNT` | `120` | Cycles of a new Razorpay subscription. |
 //!
 //! Several provider API fields were written from memory: see the README's "Provider fields to
-//! verify" before taking real payments. The package targets Laravel Rust 0.3, which is in beta,
+//! verify" before taking real payments. The package targets Laravel Rust 0.4, which is in beta,
 //! and may need changes when the framework releases breaking changes.
 
 #![warn(missing_docs)]
